@@ -1,0 +1,51 @@
+/* Dark theme layer for the FreshOrigin case study (loaded after visual.css). */
+:root {
+  --bg: #08090b; --card: #0f1114; --ink: #f2f1ec; --ink-2: #c9cbd0; --muted: #8d9097;
+  --line: rgba(255,255,255,.08); --line-2: rgba(255,255,255,.14);
+  --display: "Syne", "Inter", system-ui, sans-serif;
+  --shadow: 0 20px 50px -30px rgba(0,0,0,.8); --shadow-lg: 0 30px 70px -30px rgba(0,0,0,.9);
+  --t-blue-bg: rgba(91,140,255,.15);  --t-blue: #8fb0ff;
+  --t-green-bg: rgba(53,214,181,.14); --t-green: #5fe0bf;
+  --t-orange-bg: rgba(255,122,69,.15); --t-orange: #ff9a6e;
+  --t-purple-bg: rgba(164,139,255,.15); --t-purple: #bfaeff;
+  --t-pink-bg: rgba(255,95,162,.15);  --t-pink: #ff8cbc;
+  --t-yellow-bg: rgba(242,176,77,.15); --t-yellow: #f6c578;
+  --t-teal-bg: rgba(53,214,181,.14);  --t-teal: #5fe0bf;
+  --t-red-bg: rgba(255,95,95,.15);    --t-red: #ff8a8a;
+  --t-gray-bg: rgba(255,255,255,.06); --t-gray: #c9cbd0;
+}
+html { overflow-x: clip; }
+body { overflow-x: clip; }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(60vw 50vh at 85% -10%, rgba(255,122,69,.2), transparent 70%),
+              radial-gradient(50vw 50vh at -10% 45%, rgba(255,122,69,.07), transparent 70%); }
+body > * { position: relative; z-index: 1; }
+body > .topnav { position: sticky; z-index: 50; }
+body > .lightbox { position: fixed; z-index: 100; }
+::selection { background: #ff7a45; color: #0b0c0e; }
+.topnav { background: rgba(8,9,11,.72); }
+.topnav nav a:hover, .topnav nav a.active { background: rgba(255,255,255,.07); }
+.btn-dark { background: #ff7a45; color: #0b0c0e; }
+.btn-dark:hover { box-shadow: 0 12px 30px -10px #ff7a45; }
+.btn-light { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.18); color: var(--ink); }
+.cs-hero h1, .sec-head h2 { font-weight: 800; letter-spacing: -.035em; }
+.cs-hero h1 { font-size: clamp(2.3rem, 4.8vw, 4rem); }
+.sec-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+.stat, .panel, .flow-step, .reco div, .shots figure { background: var(--card); border-color: var(--line); }
+.stat .num { color: #ff7a45; }
+.stat::after { opacity: .12; }
+.panel { border-radius: 22px; }
+.flow-step:not(:last-child)::after { color: #ff7a45; }
+.compare .col div { border-top-color: rgba(255,255,255,.07); }
+.figure img { border-color: var(--line); }
+.float-chip { color: #4a5159; }
+.float-chip b { color: #1d2125; }
+.heat .l0 { background: rgba(255,255,255,.04); } .heat .l1 { background: rgba(242,176,77,.22); } .heat .l2 { background: rgba(255,154,110,.32); }
+.heat .l3 { background: rgba(255,107,91,.48); } .heat .l4 { background: #e5534b; color: #fff; }
+.heat b { background: rgba(0,0,0,.35); color: var(--ink); }
+.reco div:hover, .flow-step:hover, .panel:hover { border-color: rgba(255,122,69,.4); }
+.panel, .flow-step, .reco div { transition: border-color .3s; }
+footer { border-top: 1px solid var(--line); margin-top: 60px; }
+.cs-hero h1 { font-size: clamp(2.1rem, 3.7vw, 3.3rem); line-height: 1.05; }
+.prop { background: rgba(255,255,255,.05); border-color: var(--line-2); color: var(--ink); }
+.compare .col h4 { font-family: var(--display); }

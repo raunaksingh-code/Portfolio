@@ -2,16 +2,18 @@
    Every number here is sourced directly from the underlying report — see
    the "Key Findings" and "Downloads" sections on each page for the source. */
 
+var CASE_ACCENT = (getComputedStyle(document.documentElement).getPropertyValue('--c') || '').trim() || '#c8ff4d';
 var CASE_CHART_THEME = {
-  ink: '#0e1b2c',
-  body: '#3c4756',
-  muted: '#6b7785',
-  grid: '#e3e6ea',
-  accent: '#8a6d3b',
-  accentSoft: '#cfae6b',
-  neutral: '#cfd4da',
-  font: { family: 'Inter', size: 11 }
+  ink: 'rgba(242,241,236,.78)',
+  body: '#c9cbd0',
+  muted: '#8d9097',
+  grid: 'rgba(255,255,255,.07)',
+  accent: CASE_ACCENT,
+  accentSoft: CASE_ACCENT + '99',
+  neutral: 'rgba(255,255,255,.22)',
+  font: { family: 'Inter', size: 12 }
 };
+if (typeof Chart !== 'undefined') { Chart.defaults.color = '#c9cbd0'; Chart.defaults.borderColor = 'rgba(255,255,255,.07)'; }
 
 function baseBarOptions(yLabel) {
   var t = CASE_CHART_THEME;
@@ -20,7 +22,7 @@ function baseBarOptions(yLabel) {
     maintainAspectRatio: false,
     plugins: {
       legend: { position: 'top', labels: { color: t.body, font: t.font } },
-      tooltip: { backgroundColor: t.ink }
+      tooltip: { backgroundColor: '#16181c', borderColor: 'rgba(255,255,255,.12)', borderWidth: 1, padding: 10 }
     },
     scales: {
       x: { ticks: { color: t.body, font: t.font }, grid: { display: false } },
@@ -40,7 +42,7 @@ function baseLineOptions(yLabel) {
     maintainAspectRatio: false,
     plugins: {
       legend: { position: 'top', labels: { color: t.body, font: t.font } },
-      tooltip: { backgroundColor: t.ink }
+      tooltip: { backgroundColor: '#16181c', borderColor: 'rgba(255,255,255,.12)', borderWidth: 1, padding: 10 }
     },
     scales: {
       x: { ticks: { color: t.body, font: t.font }, grid: { display: false } },
@@ -109,7 +111,7 @@ function initBritanniaCharts() {
       datasets: [{
         data: [34, 30, 14, 6, 16],
         backgroundColor: [t.accent, t.ink, '#5b7a99', t.muted, t.neutral],
-        borderColor: '#fff',
+        borderColor: '#0f1114',
         borderWidth: 2
       }]
     },

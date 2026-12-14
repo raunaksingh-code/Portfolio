@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="--c:#ff7a45">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +8,9 @@
 <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/visual.css">
+<link rel="stylesheet" href="../assets/css/fo-dark.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -33,7 +34,7 @@
   <!-- HERO -->
   <section class="cs-hero">
     <div class="rv">
-      <a class="back" href="../index.html#case-studies">← All projects</a>
+      <a class="back" href="../index.html#projects">← All projects</a>
       <div style="display:flex;gap:6px;flex-wrap:wrap">
         <span class="tag orange">Supply Chain Management</span><span class="tag yellow">PGDM Term 5 · Group 9</span>
       </div>
@@ -186,7 +187,7 @@
     <div class="links">
       <a href="../assets/docs/FreshOrigin_Supply_Chain_Report.docx" download><span class="li">📄</span><div><b>Download the report</b><span>Group 9 · SCM · Word document</span></div></a>
       <a href="https://raunaksingh-code.github.io/Fresh-Origin-SCM/" target="_blank" rel="noopener"><span class="li">🛒</span><div><b>Open the live store</b><span>Academic demo: no real orders are taken</span></div></a>
-      <a href="../index.html#case-studies"><span class="li">←</span><div><b>Back to all projects</b><span>Raunak Singh · Portfolio</span></div></a>
+      <a href="../index.html#projects"><span class="li">←</span><div><b>Back to all projects</b><span>Raunak Singh · Portfolio</span></div></a>
     </div>
   </section>
 </main>
@@ -200,9 +201,9 @@
 (function () {
   if (!window.Chart) return;
   Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
-  Chart.defaults.color = '#4a5159';
+  Chart.defaults.color = '#c9cbd0';
   Chart.defaults.plugins.legend.display = false;
-  var grid = { color: '#efece5' }, ORANGE = '#e7662f', INK = '#1d2125', GREEN = '#22a06b', RED = '#e5534b', MUTED = '#d6d1c7';
+  var grid = { color: 'rgba(255,255,255,.07)' }, ORANGE = '#ff7a45', INK = '#f2f1ec', GREEN = '#35d6b5', RED = '#ff6b5b', MUTED = 'rgba(255,255,255,.22)';
   var rupee = function (v) { return '₹' + v; };
 
   new Chart(document.getElementById('siteChart'), {
@@ -214,14 +215,14 @@
   new Chart(document.getElementById('supplierChart'), {
     type: 'bar',
     data: { labels: ['Godrej (chicken)', 'Harbour Exports (marine)', 'Sudham (packaging)', 'Percept (prawns)', 'A.H.M. Shaikh (eggs)', 'Sea Rock (freshwater)'],
-      datasets: [{ data: [8.50, 8.10, 7.70, 7.45, 6.90, 6.75], backgroundColor: ['#22a06b', '#2f6feb', '#8a6a00', '#e7662f', '#b02a6b', '#1b6f73'], borderRadius: 6, barThickness: 20 }] },
+      datasets: [{ data: [8.50, 8.10, 7.70, 7.45, 6.90, 6.75], backgroundColor: ['#35d6b5', '#5b8cff', '#f2b04d', '#ff7a45', '#ff5fa2', '#4fc3ff'], borderRadius: 6, barThickness: 20 }] },
     options: { indexAxis: 'y', maintainAspectRatio: false, scales: { x: { min: 0, max: 10, grid: grid }, y: { grid: { display: false } } } }
   });
 
   new Chart(document.getElementById('spendChart'), {
     type: 'doughnut',
     data: { labels: ['Marine fish', 'Prawns', 'Chicken', 'Freshwater fish', 'Eggs'],
-      datasets: [{ data: [41544, 10799, 9372, 5328, 1219], backgroundColor: [ORANGE, '#f2b632', '#2f6feb', '#1b6f73', '#b02a6b'], borderWidth: 3, borderColor: '#fff' }] },
+      datasets: [{ data: [41544, 10799, 9372, 5328, 1219], backgroundColor: [ORANGE, '#f2b04d', '#5b8cff', '#35d6b5', '#ff5fa2'], borderWidth: 3, borderColor: '#0f1114' }] },
     options: { maintainAspectRatio: false, cutout: '62%', plugins: { legend: { display: true, position: 'right' },
       tooltip: { callbacks: { label: function (c) { return c.label + ': ₹' + c.raw.toLocaleString('en-IN') + '/day'; } } } } }
   });
@@ -244,7 +245,7 @@
   new Chart(document.getElementById('ebitdaChart'), {
     type: 'bar',
     data: { labels: ['Pilot · 60/day', 'Ramp-up · 120/day', 'Steady · 180/day', 'Hub cap · 220/day'],
-      datasets: [{ data: [-5.17, -3.12, -1.08, 0.29], backgroundColor: [RED, RED, '#f2a39d', GREEN], borderRadius: 6 }] },
+      datasets: [{ data: [-5.17, -3.12, -1.08, 0.29], backgroundColor: [RED, RED, 'rgba(255,107,91,.5)', GREEN], borderRadius: 6 }] },
     options: { maintainAspectRatio: false, scales: { y: { grid: grid, ticks: { callback: function (v) { return '₹' + v + 'L'; } } }, x: { grid: { display: false } } },
       plugins: { tooltip: { callbacks: { label: function (c) { return 'EBITDA ₹' + c.raw + ' lakh / month'; } } } } }
   });
@@ -258,8 +259,8 @@
       plugins: { tooltip: { callbacks: { label: function (c) { return (c.label === 'Monsoon mix' ? '~' : '') + c.raw + ' orders/day to break even'; } } } } },
     plugins: [{ id: 'cap', afterDatasetsDraw: function (ch) {
       var x = ch.scales.x.getPixelForValue(220), a = ch.chartArea, ctx = ch.ctx;
-      ctx.save(); ctx.strokeStyle = '#1d2125'; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(x, a.top); ctx.lineTo(x, a.bottom); ctx.stroke();
-      ctx.setLineDash([]); ctx.fillStyle = '#1d2125'; ctx.font = '600 11px Inter'; ctx.fillText('2-hub cap 220', x + 6, a.top + 10); ctx.restore();
+      ctx.save(); ctx.strokeStyle = '#f2f1ec'; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(x, a.top); ctx.lineTo(x, a.bottom); ctx.stroke();
+      ctx.setLineDash([]); ctx.fillStyle = '#f2f1ec'; ctx.font = '600 11px Inter'; ctx.fillText('2-hub cap 220', x + 6, a.top + 10); ctx.restore();
     } }]
   });
 })();
