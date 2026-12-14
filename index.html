@@ -1,96 +1,257 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Raunak Singh — Finance &amp; Business Analytics Portfolio</title>
-<meta name="description" content="Raunak Singh — PGDM candidate at Great Lakes Institute of Management, Gurgaon. Equity research, financial modeling and business analytics case studies.">
+<title>Raunak Singh — Finance · Analytics · Operations</title>
+<meta name="description" content="Raunak Singh — PGDM 2025–27, Great Lakes Institute of Management, Gurgaon. Finance, analytics and supply chain projects, plus Placement Mantra, a placement prep portal I built.">
+<meta name="theme-color" content="#08090b">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  (function () {
+    var d = document.documentElement; d.classList.remove('no-js');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    d.classList.add(reduce ? 'no-anim' : 'anim');
+  })();
+</script>
 </head>
 <body>
 
-<!-- ================= NAVBAR ================= -->
-<header class="navbar" id="navbar">
-  <div class="container">
-    <a href="#top" class="brand">Raunak <span>Singh</span></a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#case-studies">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#achievements">Achievements</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="nav-cta">
-      <a class="btn btn-primary btn-sm" href="assets/docs/Raunak_Singh_CV.pdf" download>Download CV</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </button>
-    </div>
+<!-- Preloader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-top"><span>Raunak Singh</span><span>Portfolio ©2026</span></div>
+  <div>
+    <div class="loader-count"><span id="loaderNum">0</span>%</div>
+    <div class="loader-bar"><i id="loaderBar"></i></div>
   </div>
+</div>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"><span id="cursorLabel"></span></div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <a href="#top" class="logo" data-cursor="hover"><i></i>RS©</a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#builds">Builds</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-lime magnetic" href="assets/docs/Raunak_Singh_CV.pdf" download><span>Resume</span><span class="arrow">↓</span></a>
 </header>
 
+<main id="top">
+
 <!-- ================= HERO ================= -->
-<section class="hero" id="top">
+<section class="hero" id="hero">
+  <div class="blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+  <div class="grid-lines"></div>
   <div class="container">
-    <div class="hero-copy">
-      <span class="hero-eyebrow">PGDM 2025–27 · Great Lakes Institute of Management, Gurgaon</span>
-      <h1>Raunak Singh</h1>
-      <p class="hero-role">Finance &amp; Business Analytics</p>
-      <p class="hero-desc">Intellectually curious management professional specializing in financial analysis and operations. Focused on private markets data, valuation support, and financial due diligence — turning structured analytics into decisions leadership can act on.</p>
-      <div class="hero-actions">
-        <a href="#case-studies" class="btn btn-primary">View Projects</a>
-        <a href="assets/docs/Raunak_Singh_CV.pdf" download class="btn btn-outline">Download CV</a>
-      </div>
+    <div class="hero-meta reveal-up">
+      <span class="avail"><i></i>Open to finance, analytics &amp; ops roles</span>
+      <span class="loc">PGDM '27 · Great Lakes, Gurgaon</span>
     </div>
-    <div class="hero-visual">
-      <div class="hero-image-wrapper">
-        <img src="Profile Picture.jpg" alt="Raunak Singh">
+    <h1 class="hero-title char-up" aria-label="Raunak Singh">
+      <span class="line" data-split>Raunak</span>
+      <span class="line r" data-split>Singh</span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-lede reveal-up">I turn
+        <span class="rotator" id="rotator"><span class="on">numbers</span><span>raw data</span><span>supply chains</span><span>ideas</span></span><br>
+        into <span class="serif">decisions</span> people can act on.</p>
+      <div class="hero-mini reveal-up">
+        <div><b data-count="14">14</b><span>months work-ex</span></div>
+        <div><b data-count="9">9</b><span>projects &amp; builds</span></div>
+        <div><b>#<span data-count="8">8</span></b><span>of 751 · IIM Rohtak</span></div>
+      </div>
+      <a href="#about" class="scroll-badge reveal-up" data-cursor="hover" aria-label="Scroll down">
+        <svg viewBox="0 0 112 112" aria-hidden="true">
+          <defs><path id="circ" d="M56,56 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <text><textPath href="#circ">Scroll · to · explore · Scroll · to · explore ·</textPath></text>
+        </svg>
+        <span class="arr">↓</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee tilt" aria-hidden="true">
+  <div class="marquee-track" data-marquee="1">
+    <span>Financial Modeling</span><span>Valuation</span><span>Python</span><span>Supply Chain</span><span>Due Diligence</span><span>Product Building</span><span>Analytics</span><span>Strategy</span>
+  </div>
+</div>
+
+<!-- ================= ABOUT / BENTO ================= -->
+<section class="sec" id="about">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">01 — About</div>
+        <h2 class="big-title"><span class="split-line"><span>Hi, I'm</span></span><span class="split-line"><span><span class="serif">Raunak.</span></span></span></h2>
+      </div>
+      <p class="sec-note reveal-up">Finance, analytics and operations, plus the habit of building the tool when one doesn't exist yet.</p>
+    </div>
+
+    <div class="bento">
+      <div class="tile t-photo reveal-up" data-glow>
+        <img src="assets/img/profile.jpg" alt="Raunak Singh" data-parallax>
+        <div class="cap">
+          <h3>Raunak Singh</h3>
+          <div class="chips"><span class="chip">🎓 PGDM 2025–27</span><span class="chip">🏛️ Great Lakes, Gurgaon</span><span class="chip">🗣️ English · Hindi</span></div>
+        </div>
+      </div>
+
+      <div class="tile t-statement reveal-up" data-glow>
+        <p id="statement">I work where finance, analytics and operations meet. I model the numbers, read the data, map the supply chain, and when a tool is missing, I build it.</p>
+      </div>
+
+      <div class="tile t-ring reveal-up" data-glow>
+        <div class="ring-wrap"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="40"/><circle class="fg" id="ringFg" cx="50" cy="50" r="40"/></svg></div>
+        <span class="lbl">Work experience</span>
+        <div><div class="num"><span data-count="14">14</span></div><span style="color:var(--muted)">months · Abhiyan Minerals</span></div>
+      </div>
+
+      <div class="tile t-rank reveal-up" data-glow>
+        <span class="lbl">IIM Rohtak Pitchers</span>
+        <div><div class="num">#<span data-count="8">8</span><small>/751</small></div><span style="color:#b9b2ff">teams nationally</span></div>
+      </div>
+
+      <div class="tile t-loc reveal-up" data-glow>
+        <div class="globe"><i></i></div>
+        <span class="lbl">Based in</span>
+        <div><div class="clock" id="clock">--:--</div><span style="color:var(--muted)">Gurgaon, India · IST</span></div>
+      </div>
+
+      <a class="tile t-pm reveal-up" href="https://placementmantra.shop" target="_blank" rel="noopener" data-glow data-cursor="Visit">
+        <span class="lbl" style="color:#9ff0c9">I built</span>
+        <div><div class="num" style="font-size:clamp(2.4rem,3.6vw,3.4rem)"><span data-count="4290" data-sep>4,290</span></div><span style="color:#bfeed8">interview questions on Placement Mantra ↗</span></div>
+      </a>
+
+      <div class="tile t-tools reveal-up" data-glow>
+        <span class="lbl">Daily toolkit</span>
+        <div style="overflow:hidden">
+          <div class="logo-belt" data-marquee="0.6">
+            <span class="ic"><img src="assets/img/icons/excel.svg" alt="Excel"></span>
+            <span class="ic"><img src="assets/img/icons/python.svg" alt="Python"></span>
+            <span class="ic"><img src="assets/img/icons/pandas.svg" alt="Pandas"></span>
+            <span class="ic"><img src="assets/img/icons/mysql.svg" alt="SQL"></span>
+            <span class="ic"><img src="assets/img/icons/scikitlearn.svg" alt="scikit-learn"></span>
+            <span class="ic"><img src="assets/img/icons/react.svg" alt="React"></span>
+            <span class="ic"><img src="assets/img/icons/fastapi.svg" alt="FastAPI"></span>
+            <span class="ic"><img src="assets/img/icons/googlegemini.svg" alt="Gemini"></span>
+            <span class="ic"><img src="assets/img/icons/github.svg" alt="GitHub"></span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
-  <div class="scroll-cue"><span class="line"></span> Scroll</div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section class="section" id="about">
+<!-- ================= BUILDS ================= -->
+<section class="sec" id="builds">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">01 · About</span>
-      <h2 class="section-title">Profile Summary</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-summary reveal">
-        <p>Intellectually curious management professional with experience in coordination and financial analysis, supporting operational campaigns through structured analysis and clear communication that drives actionable outcomes.</p>
-        <ul class="value-list">
-          <li><b>Financial Due Diligence</b> — built 5-year financial blueprints and evaluated equity for large-cap FMCG companies, including Hindustan Unilever and Britannia Industries.</li>
-          <li><b>Data &amp; Analytics</b> — performed EDA, clustering and regression modeling on a 913K+ record job-seeker dataset using Python.</li>
-          <li><b>Operational Excellence</b> — coordinated 80+ auction operations and improved workflow accuracy, cutting operational errors by 10%.</li>
-          <li><b>Strategic Case Competitions</b> — consistently ranked among top performers nationally, including Top 8 of 751 teams at IIM Rohtak and 2nd Rank at IIM Bangalore.</li>
-        </ul>
-        <p style="margin-top:22px; font-size:0.9rem; color:var(--muted);">Languages: English, Hindi</p>
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">02 — Things I've built</div>
+        <h2 class="big-title"><span class="split-line"><span>Selected</span></span><span class="split-line"><span><span class="serif">builds</span></span></span></h2>
       </div>
-      <div class="stats-row reveal">
-        <div class="stat-chip">
-          <span class="num">11 Mo.</span>
-          <span class="label">Professional Experience</span>
+      <p class="sec-note reveal-up">Both are live. Scroll and the cards stack.</p>
+    </div>
+
+    <div class="stack">
+      <article class="build pm">
+        <div class="build-copy">
+          <div class="build-idx"><span>01</span><span>Product · Live</span></div>
+          <h3>Placement<br>Mantra</h3>
+          <p class="one">My campus's placement prep portal, covering everything from aptitude to the final interview.</p>
+          <div class="build-stats">
+            <div><b data-count="4290" data-sep>4,290</b><span>real interview questions</span></div>
+            <div><b><span data-count="111">111</span> JDs</b><span>from 70 companies</span></div>
+            <div><b data-count="45">45</b><span>aptitude topics</span></div>
+            <div><b data-count="7">7</b><span>timed mock tests</span></div>
+          </div>
+          <div class="build-actions">
+            <a class="btn btn-lime magnetic" href="https://placementmantra.shop" target="_blank" rel="noopener"><span>Visit live site</span><span class="arrow">↗</span></a>
+          </div>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">Gemini AI coach</span><span class="tag">ATS scoring</span></div>
         </div>
-        <div class="stat-chip">
-          <span class="num">Top 8/751</span>
-          <span class="label">IIM Rohtak Pitchers</span>
+        <div class="build-media">
+          <div class="device" data-tilt>
+            <div class="device-bar"><i></i><i></i><i></i><span>placementmantra.shop</span></div>
+            <div class="device-shot"><img src="assets/img/projects/pm-home.jpg" alt="Placement Mantra home page" data-shot></div>
+          </div>
+          <div class="float-tag a" data-float><b>✨ AI Coach</b>ATS score + answer feedback</div>
+          <div class="float-tag b" data-float><b>📈 Progress</b>scores, accuracy, coverage</div>
         </div>
-        <div class="stat-chip">
-          <span class="num">2nd Rank</span>
-          <span class="label">IIM Bangalore Case Comp.</span>
+      </article>
+
+      <article class="build fo">
+        <div class="build-copy">
+          <div class="build-idx"><span>02</span><span>Supply Chain · Group project</span></div>
+          <h3>Fresh<br>Origin</h3>
+          <p class="one">A fresh fish D2C supply chain for Mumbai, designed from the 5:30 am dock auction to the doorstep. I built the website and the KPI framework.</p>
+          <div class="build-stats">
+            <div><b>0–4 °C</b><span>never frozen, dock to door</span></div>
+            <div><b><span data-count="208">208</span>/day</b><span>orders to break even</span></div>
+            <div><b data-count="21">21</b><span>suppliers scored</span></div>
+            <div><b>₹26.6 L</b><span>launch capital</span></div>
+          </div>
+          <div class="build-actions">
+            <a class="btn btn-lime magnetic" href="case-studies/fresh-origin.html"><span>Case study</span><span class="arrow">→</span></a>
+            <a class="btn btn-ghost magnetic" href="https://raunaksingh-code.github.io/Fresh-Origin-SCM/" target="_blank" rel="noopener"><span>Live store ↗</span></a>
+          </div>
+          <div class="tags"><span class="tag">Network design</span><span class="tag">Unit economics</span><span class="tag">Risk analysis</span><span class="tag">3D chain tour</span></div>
         </div>
-        <div class="stat-chip">
-          <span class="num">7</span>
-          <span class="label">Featured Projects</span>
+        <div class="build-media">
+          <div class="device" data-tilt>
+            <div class="device-bar"><i></i><i></i><i></i><span>raunaksingh-code.github.io/Fresh-Origin-SCM</span></div>
+            <div class="device-shot"><img src="assets/img/projects/fo-home.jpg" alt="FreshOrigin storefront" data-shot></div>
+          </div>
+          <div class="float-tag a" data-float><b>🐟 30 SKUs</b>cut only after you order</div>
+          <div class="float-tag b" data-float><b>🕖 2 slots</b>7–10 am · 5–8 pm</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS (case files) ================= -->
+<section class="sec work" id="projects">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">03 — Projects &amp; reports</div>
+        <h2 class="big-title"><span class="split-line"><span>Selected</span></span><span class="split-line"><span><span class="serif">work</span></span></span></h2>
+      </div>
+      <div class="work-side reveal-up">
+        <p class="sec-note">Nine projects across finance, analytics, strategy and operations. Every number below comes from the project's own report.</p>
+        <div class="work-filters" id="workFilters">
+          <button class="on" data-f="all">All <em>9</em></button>
+          <button data-f="finance">Finance <em>4</em></button>
+          <button data-f="analytics">Analytics &amp; build <em>2</em></button>
+          <button data-f="ops">Strategy &amp; ops <em>3</em></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-grid">
+      <div class="work-list" id="workList"></div>
+      <div class="work-stage-wrap">
+        <div class="work-stage" id="workStage">
+          <div class="stage-top">
+            <span class="stage-count"><b id="stageNum">01</b> / <span id="stageTotal">09</span></span>
+            <span class="stage-kind" id="stageKind"></span>
+          </div>
+          <div class="stage-bar"><i id="stageBar"></i></div>
+          <div class="stage-panels" id="stagePanels"></div>
         </div>
       </div>
     </div>
@@ -98,324 +259,181 @@
 </section>
 
 <!-- ================= EXPERIENCE ================= -->
-<section class="section section-alt" id="experience">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">02 · Experience</span>
-      <h2 class="section-title">Professional Experience</h2>
-      <p class="section-sub">Roles spanning operations coordination and founder's-office analytics.</p>
-    </div>
-
-    <div class="timeline reveal">
-      <div class="timeline-item">
-        <span class="timeline-date">Jul 2024 – May 2025</span>
-        <h3 class="timeline-role">Office Associate</h3>
-        <p class="timeline-org">Abhiyan Minerals</p>
-        <ul>
-          <li>Coordinated 80+ auction operations across internal teams and external stakeholders, ensuring timeline adherence and execution accuracy.</li>
-          <li>Processed and validated 500+ records with 100% data accuracy, strengthening data reliability.</li>
-          <li>Created MIS reports and structured summaries to support management decision-making.</li>
-          <li>Identified process gaps and improved workflows, reducing operational errors by 10%.</li>
-        </ul>
-      </div>
-
-      <div class="timeline-item">
-        <span class="timeline-date">Apr 2024 – Jun 2024</span>
-        <h3 class="timeline-role">Office Trainee Intern</h3>
-        <p class="timeline-org">Abhiyan Minerals</p>
-        <ul>
-          <li>Assisted in process analytics and execution tracking for auction-based operations.</li>
-          <li>Verified and analyzed 100+ POs and invoices, strengthening data quality and compliance.</li>
-          <li>Coordinated with buyers and internal teams to ensure smooth process flow and timely delivery.</li>
-        </ul>
-      </div>
-
-      <div class="timeline-item">
-        <span class="timeline-date">Apr 2026 – Jun 2026</span>
-        <h3 class="timeline-role">Finance Intern (Summer Internship)</h3>
-        <p class="timeline-org">Quick Clean Laundry Solutions, Gurugram</p>
-        <ul>
-          <li>Evaluated site-level P&amp;L and capital expenditure efficiency for on-premise laundry operations under a Build-Own-Operate (BOO) model.</li>
-          <li>Built an internal Knowledge Centre (Flask, Python, an internal AI knowledge assistant) consolidating Finance, Sales and Operations data into one accessible portal.</li>
-          <li>Developed a brand intelligence dashboard consolidating KPIs across the Marriott India hospitality portfolio.</li>
-        </ul>
+<section class="sec" id="experience">
+  <div class="container exp">
+    <div class="exp-side">
+      <div class="eyebrow reveal-up">04 — Experience</div>
+      <div class="num reveal-up"><span data-count="14">14</span><small>months</small></div>
+      <p style="color:var(--muted);margin-top:14px" class="reveal-up">of work experience, then a finance internship.</p>
+      <div class="exp-bar reveal-up" id="expBar">
+        <div class="row"><span>Abhiyan</span><div class="track"><div class="fill" style="left:8.33%;width:38.9%;background:var(--lime)"></div></div></div>
+        <div class="row"><span>PGDM</span><div class="track"><div class="fill" style="left:50%;width:50%;background:var(--violet)"></div></div></div>
+        <div class="row"><span>Internship</span><div class="track"><div class="fill" style="left:75%;width:8.33%;background:var(--teal)"></div></div></div>
+        <div class="years"><span></span><span>2024</span><span>2025</span><span>2026</span></div>
       </div>
     </div>
 
-    <div class="leadership-block reveal">
-      <h3>Positions of Responsibility</h3>
-      <div class="por-grid">
-        <div class="por-card">
-          <div class="role">Placement Lead · IGNTU (2020–2023)</div>
-          <div class="desc">Led placement initiatives, organizing placements, workshops and recruiter relations for 150+ students.</div>
+    <div class="timeline" id="timeline">
+      <div class="rail"><i id="railFill"></i></div>
+
+      <div class="job">
+        <span class="dot"></span>
+        <div class="job-top">
+          <div><div class="when">Jul 2024 – May 2025 · 11 months</div><h4>Office Associate</h4><div class="org">Abhiyan Minerals</div></div>
+          <span class="badge">Promoted</span>
         </div>
-        <div class="por-card">
-          <div class="role">Events Organizer · IGNTU (2020–2023)</div>
-          <div class="desc">Organized fests, seminars and workshops, successfully engaging 200+ participants.</div>
+        <div class="job-stats">
+          <div><b><span data-count="80">80</span>+</b><span>auction operations coordinated</span></div>
+          <div><b><span data-count="500">500</span>+</b><span>records validated, 100% accurate</span></div>
+          <div><b>−<span data-count="10">10</span>%</b><span>operational errors</span></div>
+        </div>
+        <div class="tags"><span class="tag">📑 MIS reports</span><span class="tag">⚙️ Workflow fixes</span><span class="tag">🤝 Stakeholders</span></div>
+      </div>
+
+      <div class="job">
+        <span class="dot"></span>
+        <div class="job-top">
+          <div><div class="when">Apr 2024 – Jun 2024 · 3 months</div><h4>Office Trainee Intern</h4><div class="org">Abhiyan Minerals</div></div>
+        </div>
+        <div class="job-stats" style="grid-template-columns:1fr 2fr">
+          <div><b><span data-count="100">100</span>+</b><span>POs &amp; invoices verified</span></div>
+          <div><b>🔨 Auctions</b><span>process analytics &amp; execution tracking</span></div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- ================= CASE STUDIES ================= -->
-<section class="section" id="case-studies">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">03 · Featured Work</span>
-      <h2 class="section-title">Projects and Reports</h2>
-      <p class="section-sub">Academic and internship projects in equity research, financial modeling, business analytics and strategy. Open a case study for the full methodology, assumptions and key takeaways.</p>
-    </div>
-
-    <div class="case-grid" id="caseGrid">
-
-      <a class="case-card reveal" href="case-studies/britannia.html">
-        <span class="case-index">01</span>
-        <span class="case-heading">
-          <span class="case-tag">Equity Research</span>
-          <span class="case-title">Britannia Industries — Equity Due Diligence Report</span>
-          <p class="case-summary">A full due-diligence assessment of India's leading biscuit maker — Q3 FY26 results, valuation debate, competitive landscape and leadership transition.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Analyst consensus average 12-month target of ₹6,766 (implies ~23–32% upside)</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/workforce-analytics.html">
-        <span class="case-index">02</span>
-        <span class="case-heading">
-          <span class="case-tag">Data Analytics</span>
-          <span class="case-title">Workforce &amp; Compensation Analytics — 913K Job Seeker Records</span>
-          <p class="case-summary">A Business Analytics study applying EDA, clustering and regression to a 913,384-record dataset to explain salary expectations.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Regression model explains ~5% of variance in expected salary; experience adds ~₹29,200/year.</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/quick-clean.html">
-        <span class="case-index">03</span>
-        <span class="case-heading">
-          <span class="case-tag">Summer Internship · PGDM 2025–27</span>
-          <span class="case-title">Quick Clean Laundry Solutions — Finance Internship</span>
-          <p class="case-summary">A dual-project internship spanning financial performance evaluation and brand intelligence reporting for a B2B laundry-services company.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Machine utilisation rose from 42% (Month 1) to 85% (Month 6), achieving a 27.5% EBITDA margin.</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/evera.html">
-        <span class="case-index">04</span>
-        <span class="case-heading">
-          <span class="case-tag">Strategy</span>
-          <span class="case-title">EVERA — Strategic Case Study on a Caffeine-Free Coffee Startup</span>
-          <p class="case-summary">A field-based strategy project on a startup turning upcycled date seeds into a caffeine-free coffee alternative, built on founder interviews and market research.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Modeled unit economics on 100g pack showing ~₹80 cost vs. ~₹174 selling price (~54% gross margin).</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/piramal.html">
-        <span class="case-index">05</span>
-        <span class="case-heading">
-          <span class="case-tag">Investment Analysis</span>
-          <span class="case-title">Piramal Enterprises — Investor Pitch Deck</span>
-          <p class="case-summary">An investor-style pitch deck analyzing Piramal Enterprises' diversified Financial Services and Pharma business, strategy and financial trajectory.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Revenue grew ~9.5% CAGR (FY20–FY24) while Debt/Equity steadily fell from 1.6x to 0.6x.</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/fadm-assignment.html">
-        <span class="case-index">06</span>
-        <span class="case-heading">
-          <span class="case-tag">Financial Accounting &amp; Decision Making</span>
-          <span class="case-title">Hindustan Unilever — Ratio Analysis</span>
-          <p class="case-summary">A group assignment analyzing Hindustan Unilever Limited (HUL) using financial ratios to formulate a data-backed investment decision.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Identified strong market dominance and strategic adaptability through vertical and ratio analysis.</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-      <a class="case-card reveal" href="case-studies/coc-g8.html">
-        <span class="case-index">07</span>
-        <span class="case-heading">
-          <span class="case-tag">Financial Management</span>
-          <span class="case-title">Cost of Capital Analysis — Multi-Company Assessment</span>
-          <p class="case-summary">A comparative Cost of Capital (WACC, CAPM, DGM) analysis for Solar Industries India Ltd, Deepak Nitrite Ltd, and Pidilite Industries Ltd.</p>
-          <p class="case-metric" style="margin-top: 8px; font-size: 0.95rem; font-weight: 500;"><strong>Key Finding:</strong> Calculated a Blended Cost of Equity (Ke) of 12.81% for Solar Industries, 11.83% for Deepak Nitrite, and 11.92% for Pidilite.</p>
-        </span>
-        <span class="case-toggle-icon">→</span>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= SKILLS & CERTIFICATIONS ================= -->
-<section class="section section-alt" id="skills">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">04 · Capabilities</span>
-      <h2 class="section-title">Skills &amp; Certifications</h2>
-    </div>
-    <div class="skills-cert-grid">
-      <div class="reveal">
-        <div class="subhead">Financial Modeling &amp; Valuation</div>
-        <div class="chip-list" style="margin-bottom: 24px;">
-          <span class="chip">Excel (Financial Modeling, DCF, Sensitivity Analysis)</span>
-          <span class="chip">Comparable Company Analysis</span>
-          <span class="chip">Precedent Transactions</span>
+      <div class="job">
+        <span class="dot"></span>
+        <div class="job-top">
+          <div><div class="when">Apr 2026 – Jun 2026 · Summer internship</div><h4>Finance Intern</h4><div class="org">Quick Clean Laundry Solutions, Gurugram</div></div>
+          <a class="badge" href="case-studies/quick-clean.html" style="background:var(--teal)">Case →</a>
         </div>
-        <div class="subhead">Data &amp; Programming</div>
-        <div class="chip-list" style="margin-bottom: 24px;">
-          <span class="chip">Python (Pandas, Scikit-learn, Matplotlib)</span>
-          <span class="chip">SQL</span>
+        <div class="job-stats">
+          <div><b>42→85%</b><span>machine utilisation, month 1 → 6</span></div>
+          <div><b>27.5%</b><span>EBITDA margin at the site</span></div>
+          <div><b>🤖 AI</b><span>Knowledge Centre (Flask)</span></div>
         </div>
-        <div class="subhead">Core Competencies</div>
-        <div class="chip-list">
-          <span class="chip">NISM/SEBI Investor Certification</span>
-          <span class="chip">Problem Solving</span>
-          <span class="chip">Stakeholder Management</span>
-        </div>
+        <div class="tags"><span class="tag">📊 Site P&amp;L</span><span class="tag">🏗️ Capex review</span><span class="tag">🏨 Marriott brand dashboard</span></div>
       </div>
-      <div class="reveal">
-        <div class="subhead">Certifications</div>
-        <div class="cert-list">
-          <div class="cert-item">
-            <div class="cert-name">Business Negotiation — Silver Medalist</div>
-            <div class="cert-meta">IIFT Delhi · 6 Months · 2025</div>
-          </div>
-          <div class="cert-item" style="opacity: 0.75;">
-            <div class="cert-name" style="font-size: 0.95rem;">Green Belt Six Sigma</div>
-            <div class="cert-meta">Grant Thornton · 2025</div>
-          </div>
-          <div class="cert-item" style="opacity: 0.75;">
-            <div class="cert-name" style="font-size: 0.95rem;">HR Strategy Execution</div>
-            <div class="cert-meta">IIM Ahmedabad · 6 Months · 2025</div>
-          </div>
+
+      <div class="job">
+        <span class="dot"></span>
+        <div class="job-top">
+          <div><div class="when">2020 – 2023 · IGNTU</div><h4>Placement Lead &amp; Events Organizer</h4><div class="org">Positions of responsibility</div></div>
+        </div>
+        <div class="job-stats" style="grid-template-columns:1fr 1fr">
+          <div><b><span data-count="150">150</span>+</b><span>students supported in placements</span></div>
+          <div><b><span data-count="200">200</span>+</b><span>event participants</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= ACHIEVEMENTS ================= -->
-<section class="section" id="achievements">
+<!-- ================= SKILLS ================= -->
+<section class="sec" id="skills">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">05 · Recognition</span>
-      <h2 class="section-title">Achievements</h2>
-      <p class="section-sub">Results from national strategy and case competitions, plus academic honors.</p>
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">05 — Skills</div>
+        <h2 class="big-title"><span class="split-line"><span>Skill</span></span><span class="split-line"><span><span class="serif">universe</span></span></span></h2>
+      </div>
+      <p class="sec-note reveal-up">Four orbits, one for each kind of skill. Hover a skill to see where I used it.</p>
     </div>
-    <div class="achv-list reveal">
-      <div class="achv-item">
-        <div class="achv-badge">🏆</div>
-        <div>
-          <div class="achv-title">Winner — Business Idea Presentation Competition</div>
-          <div class="achv-desc">Indira Gandhi National Tribal University (IGNTU), 2022</div>
+
+    <div class="universe-wrap reveal-up">
+      <div class="legend" id="legend"></div>
+      <div class="uni-hint">Hover to pause · click a legend item to focus</div>
+      <div class="stage-box" id="stageBox">
+        <div class="stage" id="stage">
+          <svg class="orbits" id="orbits" viewBox="0 0 1200 760"></svg>
+          <div class="core"><img src="assets/img/profile.jpg" alt=""></div>
         </div>
       </div>
-      <div class="achv-item">
-        <div class="achv-badge">2nd</div>
-        <div>
-          <div class="achv-title">2nd Rank — IIM Bangalore Strategy Case Competition</div>
-          <div class="achv-desc">2025</div>
-        </div>
+      <div class="tip" id="tip"></div>
+    </div>
+
+    <div class="matrix-wrap reveal-up">
+      <h3>Skills × projects</h3>
+      <p class="sub">Each dot marks a project where I used that skill.</p>
+      <div class="matrix" id="matrix"></div>
+    </div>
+
+    <div class="cert-row">
+      <div class="cert reveal-up"><div class="medal" style="background:#2b2b2f;color:#d9d9e0">🥈</div><div><b>Business Negotiation, Silver Medalist</b><span>IIFT Delhi · 2025</span></div></div>
+      <div class="cert reveal-up"><div class="medal" style="background:#12351f;color:#35d67a">🟢</div><div><b>Green Belt Six Sigma</b><span>Grant Thornton · 2025</span></div></div>
+      <div class="cert reveal-up"><div class="medal" style="background:#1b2547;color:#4d8dff">🎓</div><div><b>HR Strategy Execution</b><span>IIM Ahmedabad · 2025</span></div></div>
+      <div class="cert reveal-up"><div class="medal" style="background:#3a3110;color:#ffc43d">📈</div><div><b>NISM / SEBI Investor Certification</b><span>NISM</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WINS ================= -->
+<section class="sec" id="wins">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">06 — Recognition</div>
+        <h2 class="big-title"><span class="split-line"><span>The <span class="serif">wins</span></span></span></h2>
       </div>
-      <div class="achv-item">
-        <div class="achv-badge">8/751</div>
-        <div>
-          <div class="achv-title">Ranked Top 8 of 751 Teams — IIM Rohtak Pitchers</div>
-          <div class="achv-desc">2025</div>
-        </div>
-      </div>
-      <div class="achv-item">
-        <div class="achv-badge">2nd</div>
-        <div>
-          <div class="achv-title">2nd Rank — Tariff War Poster-Making Competition</div>
-          <div class="achv-desc">Great Lakes Institute of Management, 2025</div>
-        </div>
-      </div>
+    </div>
+    <div class="wins">
+      <div class="win w1 reveal-up" data-tilt-card><span class="ico">🚀</span><div class="rank">#<span data-count="8">8</span></div><div class="what">IIM Rohtak Pitchers</div><div class="where">Top 8 of 751 teams · 2025</div></div>
+      <div class="win w2 reveal-up" data-tilt-card><span class="ico">🥈</span><div class="rank">2<sup>nd</sup></div><div class="what">IIM Bangalore Strategy Case Competition</div><div class="where">2025</div></div>
+      <div class="win w3 reveal-up" data-tilt-card><span class="ico">🎨</span><div class="rank">2<sup>nd</sup></div><div class="what">Tariff War Poster-Making</div><div class="where">Great Lakes · 2025</div></div>
+      <div class="win w4 reveal-up" data-tilt-card><span class="ico">🏆</span><div class="rank">1<sup>st</sup></div><div class="what">Business Idea Presentation</div><div class="where">IGNTU · 2022</div></div>
     </div>
   </div>
 </section>
 
 <!-- ================= EDUCATION ================= -->
-<section class="section section-alt" id="education">
+<section class="sec" id="education">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="section-eyebrow">06 · Academics</span>
-      <h2 class="section-title">Education</h2>
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal-up">07 — Education</div>
+        <h2 class="big-title"><span class="split-line"><span>The <span class="serif">path</span></span></span></h2>
+      </div>
     </div>
-    <div class="reveal" style="overflow-x:auto;">
-      <table class="edu-table">
-        <thead>
-          <tr>
-            <th>Degree</th>
-            <th>Institute / University, City</th>
-            <th>%/CGPA</th>
-            <th>Year</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="degree">PGDM</td>
-            <td>Great Lakes Institute of Management, Gurgaon</td>
-            <td>Pursuing</td>
-            <td>2027</td>
-          </tr>
-          <tr>
-            <td class="degree">BBA</td>
-            <td>Indira Gandhi National Tribal University, Amarkantak</td>
-            <td>7.63/10</td>
-            <td>2023</td>
-          </tr>
-          <tr>
-            <td class="degree">12th</td>
-            <td>DAV Centenary Public School, Dhanbad</td>
-            <td>82.67%</td>
-            <td>2020</td>
-          </tr>
-          <tr>
-            <td class="degree">10th</td>
-            <td>Shubash Public School, Giridih</td>
-            <td>73.17%</td>
-            <td>2018</td>
-          </tr>
-        </tbody>
-      </table>
+    <div class="edu" id="edu">
+      <div class="edu-line"><i id="eduFill"></i></div>
+      <div class="edu-grid">
+        <div class="edu-step reveal-up"><div class="node-dot">📘</div><div class="yr">2018</div><h4>Class 10</h4><div class="score"><span data-count="73.17" data-dec="2">73.17</span><small>%</small></div><p>Shubash Public School, Giridih</p></div>
+        <div class="edu-step reveal-up"><div class="node-dot">📗</div><div class="yr">2020</div><h4>Class 12</h4><div class="score"><span data-count="82.67" data-dec="2">82.67</span><small>%</small></div><p>DAV Centenary Public School, Dhanbad</p></div>
+        <div class="edu-step reveal-up"><div class="node-dot">🏛️</div><div class="yr">2023</div><h4>BBA</h4><div class="score"><span data-count="7.63" data-dec="2">7.63</span><small>/10</small></div><p>IGNTU, Amarkantak</p></div>
+        <div class="edu-step now reveal-up"><div class="node-dot">🎓</div><div class="yr">2025 – 2027</div><h4>PGDM</h4><div class="score" style="color:var(--lime)">Now</div><p>Great Lakes Institute of Management, Gurgaon</p></div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ================= CONTACT ================= -->
-<section class="section contact-section" id="contact">
+<section class="contact" id="contact">
   <div class="container">
-    <div class="contact-grid">
-      <div class="reveal">
-        <span class="section-eyebrow">07 · Get in Touch</span>
-        <h2 class="section-title">Let's Talk</h2>
-        <p class="section-sub">Open to roles in financial due diligence, valuation, and data-driven investment analytics.</p>
-        <div class="contact-info">
-          <div class="contact-row"><span class="ico">@</span> raunak.pgdm27g@greatlakes.edu.in</div>
-          <div class="contact-row"><span class="ico">☎</span> +91 93343 18989</div>
-          <div class="contact-row"><span class="ico">📍</span> Gurgaon, India</div>
+    <div class="eyebrow reveal-up">08 — Contact</div>
+    <h2 class="contact-title char-up"><span class="line" style="display:block;overflow:hidden" data-split>Let's</span><span class="line" style="display:block;overflow:hidden" data-split>talk.</span></h2>
+    <div class="contact-row">
+      <div>
+        <a class="mail" href="mailto:raunak.pgdm27g@greatlakes.edu.in" data-cursor="hover">raunak.pgdm27g@greatlakes.edu.in</a>
+        <div class="socials" style="margin-top:22px">
+          <a class="btn btn-ghost magnetic" href="tel:+919334318989"><span>📞 +91 93343 18989</span></a>
+          <a class="btn btn-ghost magnetic" href="https://github.com/raunaksingh-code" target="_blank" rel="noopener"><span>GitHub ↗</span></a>
         </div>
       </div>
-      <div class="contact-card reveal">
-        <h3>Have a role in mind?</h3>
-        <p>My full resume covers experience, certifications and academic record in one page.</p>
-        <a class="btn btn-primary" href="assets/docs/Raunak_Singh_CV.pdf" download>Download CV</a>
-      </div>
+      <a class="circle-btn magnetic" href="assets/docs/Raunak_Singh_CV.pdf" download data-cursor="hover">Download<br>resume ↓</a>
     </div>
-
-    <div class="footer">
-      <span>&copy; 2026 Raunak Singh · PGDM 2025–27, Great Lakes Institute of Management, Gurgaon</span>
-      <a href="#top">Back to top ↑</a>
+    <div class="foot">
+      <span>© 2026 Raunak Singh</span>
+      <span>PGDM 2025–27 · Great Lakes Institute of Management, Gurgaon</span>
+      <a href="#top" data-cursor="hover">Back to top ↑</a>
     </div>
   </div>
 </section>
+</main>
 
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/work.js"></script>
 </body>
 </html>
