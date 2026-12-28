@@ -1,6 +1,5 @@
 /* Chart.js configs for individual case-study detail pages.
-   Every number here is sourced directly from the underlying report — see
-   the "Key Findings" and "Downloads" sections on each page for the source. */
+   Figures come from the underlying case-study reports. */
 
 var CASE_ACCENT = (getComputedStyle(document.documentElement).getPropertyValue('--c') || '').trim() || '#c8ff4d';
 var CASE_CHART_THEME = {

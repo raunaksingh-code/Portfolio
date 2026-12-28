@@ -4,19 +4,18 @@ A static, single-page professional portfolio (finance & business analytics), bui
 
 ## View it locally
 
-Just open `index.html` in a browser, or serve it so relative links behave normally:
+Build and serve only the public files.
 
 ```
-python -m http.server 8000
+python build_site.py
+python -m http.server 8000 --directory _site
 ```
 
-Then visit `http://localhost:8000`.
+Visit `http://localhost:8000`. Keep source documents private. Never serve the repository root.
 
-## Deploy it for free (pick one)
+## Deployment
 
-- **GitHub Pages**: push this folder to a GitHub repo, then enable Pages on the `main` branch (root). Your CV can link to `https://<username>.github.io/<repo>`.
-- **Vercel**: `vercel` (or drag-and-drop the folder into vercel.com) — no config needed, it's static.
-- **Netlify**: drag-and-drop the folder into app.netlify.com/drop.
+The GitHub Pages workflow publishes only `_site/` on pushes to main. Use the same output directory for any other host.
 
 ## Structure
 
@@ -29,9 +28,8 @@ Then visit `http://localhost:8000`.
 - `case-studies/fresh-origin.html`: the FreshOrigin supply chain case study. It uses `assets/css/visual.css` and `assets/js/visual.js`.
 - `case-studies/*.html` (the other seven): older detail pages using `assets/css/style.css`, `assets/js/main.js` and `assets/js/case-charts.js`.
 - `assets/img/profile.jpg`: the headshot. `assets/img/projects/`: screenshots and report figures.
-- `assets/docs/`: the downloadable CV and source reports.
 - `legacy_streamlit_app/`: the previous Streamlit version, kept for reference and no longer live.
 
 ## Updating content
 
-All content is real, sourced from `Raunak Singh_CV.pdf` and the case-study reports in `assets/docs/`. To edit a case study, open its file directly in `case-studies/` — each page is self-contained (Objective, Methodology, Assumptions, Key Findings, Key Takeaways, Tools, Downloads). The summary card on `index.html` (inside `#caseGrid`) is a separate, shorter blurb that links to the detail page — update both if a case study's framing changes. There's no CMS or data file layer; everything is plain HTML.
+Edit case studies in `case-studies/` and project summaries in `assets/js/work.js`. Keep reports, workbooks and the CV out of Git and the public site.
