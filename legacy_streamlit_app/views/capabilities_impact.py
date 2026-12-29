@@ -13,7 +13,7 @@ def render():
     with col_chart:
         # Bar chart showing quantifiable impact
         fig = go.Figure(data=[
-            go.Bar(name='Target', x=['Data Accuracy', 'Error Reduction', 'Operations Managed', 'Dashboards Built'], y=[100, 10, 80, 5], marker_color='#005A3C')
+            go.Bar(name='Target', x=['Data Accuracy', 'Savings (₹ crore)', 'Auctions (80+)', 'Dashboards Built'], y=[100, 33, 80, 5], marker_color='#005A3C')
         ])
         fig.update_layout(
             title=dict(text="Key Performance Metrics", font=dict(color="#ccd6f6")),
@@ -68,30 +68,22 @@ def render():
     """)
     st.markdown("</div>", unsafe_allow_html=True)
     
-    # Abhiyan Minerals Experience (Associate)
+    # Abhiyan Minerals Experience
     st.markdown("<div class='impact-card'>", unsafe_allow_html=True)
     st.markdown("<h4>Abhiyan Minerals</h4>", unsafe_allow_html=True)
-    st.markdown("<p style='color: #6B7280; margin-top: -10px;'><em>Office Associate | July 2024 – May 2025</em></p>", unsafe_allow_html=True)
+    st.markdown("<p style='color: #6B7280; margin-top: -10px;'><em>Office Associate | Full-time | April 2024 – May 2025 | 14 months</em></p>", unsafe_allow_html=True)
     
     col4, col5, col6 = st.columns(3)
     with col4:
-        st.metric(label="Auctions Executed", value="80+", delta="~$X M Transacted")
+        st.metric(label="Coal Auctions", value="80+", delta="21 lakh metric tons secured by the team")
     with col5:
-        st.metric(label="Data Integrity", value="100%", delta="500+ Financial Records")
+        st.metric(label="Data Integrity", value="100%", delta="500+ documents checked")
     with col6:
-        st.metric(label="Process Efficiency", value="+10%", delta="Workflow Gaps Fixed")
+        st.metric(label="Procurement Savings", value="₹33 crore")
         
     st.markdown("""
-    - Orchestrated **80+ auction operations**, ensuring stringent timeline adherence and seamless execution coordination.
-    - Maintained flawless data integrity, validating and processing **500+ records with 100% accuracy**.
-    - Designed and generated critical MIS reports and structured management summaries that drove executive decision-making.
-    - Conducted process gap analysis to streamline workflows, successfully reducing operational errors by 10%.
+    - Analyzed coal demand and market prices to recommend competitive bids for upcoming auctions, helping the procurement team save ₹33 crore on coal purchases.
+    - Coordinated bid preparation and compliance checks for 80+ auctions in which the team secured 21 lakh metric tons of coal worth approximately ₹600 crore, sustaining supply to company depots.
+    - Checked 500+ procurement and financial documents and resolved discrepancies with internal teams before reporting, maintaining 100% accuracy in records used for MIS reports and audits.
     """)
-    st.markdown("</div>", unsafe_allow_html=True)
-    
-    # Abhiyan Minerals Experience (Trainee)
-    st.markdown("<div class='impact-card'>", unsafe_allow_html=True)
-    st.markdown("<h4>Abhiyan Minerals</h4>", unsafe_allow_html=True)
-    st.markdown("<p style='color: #6B7280; margin-top: -10px;'><em>Office Trainee Intern | April 2024 – June 2024</em></p>", unsafe_allow_html=True)
-    st.markdown("Assisted in deep-dive process analytics. Strengthened financial compliance by verifying 100+ POs and facilitated communication channels.")
     st.markdown("</div>", unsafe_allow_html=True)

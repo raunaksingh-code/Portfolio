@@ -13,7 +13,7 @@ def render():
         st.markdown("""
         - **Analytical Rigor:** Proficient in EDA, clustering, and regression modeling for large-scale datasets (913K+ records).
         - **Financial Due Diligence:** Hands-on experience constructing 5-year financial blueprints, analyzing 20+ KPIs for industry giants like HUL.
-        - **Operational Excellence:** Demonstrated ability to improve workflows, leading to measurable error reductions (10%) and perfect data accuracy.
+        - **Procurement:** Helped the procurement team save ₹33 crore on coal purchases at Abhiyan Minerals.
         - **Strategic Execution:** Proven track record in managing multiple complex projects, coordinating with cross-functional teams, and delivering actionable MIS insights.
         """)
         st.markdown("</div>", unsafe_allow_html=True)
@@ -51,7 +51,7 @@ def render():
     # Timeline points
     x_dates = ["2020", "2023", "2024", "2025", "2026", "2027E"]
     y_vals = [1, 2, 3, 4, 5, 6.5]
-    labels = ["BBA begins", "BBA + award", "Abhiyan Minerals", "PGDM begins", "Dual internships", "IB Target"]
+    labels = ["BBA begins", "BBA + award", "Abhiyan Minerals<br>Office Associate<br>14 months full-time", "PGDM begins", "Dual internships", "IB Target"]
 
     # Invisible trace to force axis to include all categories
     fig.add_trace(go.Scatter(

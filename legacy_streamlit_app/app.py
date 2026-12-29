@@ -68,7 +68,7 @@ with col1:
     **Core Value Proposition:**
     - **Financial Due Diligence:** Hands-on experience constructing 5-year financial blueprints and evaluating equity for large-cap FMCG companies.
     - **Analytical Rigor:** Proficient in modeling large-scale datasets (913K+ records) using Python.
-    - **Operational Excellence:** Demonstrated ability to improve workflows, reducing operational errors by 10%.
+    - **Procurement:** Helped the procurement team save ₹33 crore on coal purchases at Abhiyan Minerals.
     - **Strategic Execution:** Consistent top 1% performer in national strategic case competitions.
     """)
     st.markdown("</div>", unsafe_allow_html=True)
@@ -92,7 +92,7 @@ fig = go.Figure()
 
 x_dates = ["2020", "2023", "2024", "2025", "2026", "2027E"]
 y_vals = [1, 2, 3, 4, 5, 6.5]
-labels = ["BBA Starts", "BBA Grad + Award", "Abhiyan Minerals<br>(Operations)", "PGDM Starts", "Dual Internships<br>(Finance/Data)", "Target: IB/CF Role"]
+labels = ["BBA Starts", "BBA Grad + Award", "Abhiyan Minerals<br>Office Associate<br>14 months full-time", "PGDM Starts", "Dual Internships<br>(Finance/Data)", "Target: IB/CF Role"]
 
 # Invisible trace to force axis ranges
 fig.add_trace(go.Scatter(

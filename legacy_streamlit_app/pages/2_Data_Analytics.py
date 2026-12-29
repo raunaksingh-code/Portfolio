@@ -46,34 +46,32 @@ with col_wa2:
 st.markdown("<br>", unsafe_allow_html=True)
 
 # 2. Operations (Abhiyan Minerals)
-st.markdown("<h3>Abhiyan Minerals: Operational Optimization</h3>", unsafe_allow_html=True)
+st.markdown("<h3>Abhiyan Minerals: Coal Procurement</h3>", unsafe_allow_html=True)
 col_op1, col_op2 = st.columns([1.2, 1])
 
 with col_op1:
     st.markdown("<div class='impact-card'>", unsafe_allow_html=True)
-    st.markdown("**Role:** Office Associate (July 2024 – May 2025)")
+    st.markdown("**Role:** Office Associate (Full-time | April 2024 – May 2025 | 14 months)")
     st.markdown("""
-    - Orchestrated **80+ auction operations**, ensuring stringent timeline adherence and seamless execution coordination.
-    - Maintained flawless data integrity, validating and processing **500+ financial records** with 100% accuracy.
-    - Designed critical MIS reports that drove executive decision-making.
-    - Conducted process gap analysis to streamline workflows, reducing operational errors by 10%.
+    - Analyzed coal demand and market prices to recommend competitive bids for upcoming auctions, helping the procurement team save ₹33 crore on coal purchases.
+    - Coordinated bid preparation and compliance checks for 80+ auctions in which the team secured 21 lakh metric tons of coal worth approximately ₹600 crore, sustaining supply to company depots.
+    - Checked 500+ procurement and financial documents and resolved discrepancies with internal teams before reporting, maintaining 100% accuracy in records used for MIS reports and audits.
     """)
     st.markdown("</div>", unsafe_allow_html=True)
 
 with col_op2:
     fig_op = go.Figure(go.Indicator(
-        mode = "gauge+number+delta",
-        value = 10,
-        delta = {'reference': 0, 'position': "top", 'suffix': "%"},
-        title = {'text': "Error Reduction Achieved", 'font': {'color': '#ccd6f6', 'size': 18}},
+        mode = "gauge+number",
+        value = 100,
+        title = {'text': "MIS and Audit Record Accuracy", 'font': {'color': '#ccd6f6', 'size': 18}},
         number = {'suffix': "%", 'font': {'color': '#D4AF37'}},
         gauge = {
-            'axis': {'range': [None, 20], 'tickwidth': 1, 'tickcolor': "#8892b0"},
+            'axis': {'range': [0, 100], 'tickwidth': 1, 'tickcolor': "#8892b0"},
             'bar': {'color': "#D4AF37"},
             'bgcolor': "rgba(0,0,0,0)",
             'steps': [
-                {'range': [0, 10], 'color': "rgba(17, 43, 60, 0.5)"},
-                {'range': [10, 20], 'color': "rgba(0, 90, 60, 0.4)"}
+                {'range': [0, 50], 'color': "rgba(17, 43, 60, 0.5)"},
+                {'range': [50, 100], 'color': "rgba(0, 90, 60, 0.4)"}
             ],
         }
     ))

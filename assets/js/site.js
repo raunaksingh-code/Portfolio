@@ -45,7 +45,7 @@
   var RINGS = [
     { name: 'People', color: '#ff5fa2', rx: 175, ry: 92, speed: 0.16, items: [
       { n: 'Negotiation', e: '🤝', u: 'Silver medal, Business Negotiation (IIFT Delhi)' },
-      { n: 'Stakeholder mgmt', e: '🧭', u: '80+ auction operations with buyers and internal teams at Abhiyan Minerals' },
+      { n: 'Stakeholder mgmt', e: '🧭', u: 'Bid preparation and compliance checks for 80+ coal auctions at Abhiyan Minerals' },
       { n: 'Pitching', e: '🎤', u: 'Top 8 of 751 at IIM Rohtak Pitchers; 2nd at IIM Bangalore' }
     ]},
     { name: 'Finance', color: '#c8ff4d', rx: 305, ry: 165, speed: -0.09, items: [
@@ -66,8 +66,8 @@
       { n: 'Risk analysis', e: '⚠️', u: 'FreshOrigin: 23-risk register and breakeven shocks' },
       { n: 'KPI design', e: '🎯', u: 'FreshOrigin KPI framework, Marriott brand dashboard at Quick Clean' },
       { n: 'Six Sigma', e: '🟢', u: 'Green Belt, Grant Thornton (2025)' },
-      { n: 'MIS reporting', e: '📑', u: 'Management reports at Abhiyan Minerals' },
-      { n: 'Process improvement', e: '⚙️', u: 'Workflow fixes cut operational errors by 10% at Abhiyan Minerals' },
+      { n: 'MIS reporting', e: '📑', u: 'Checked 500+ documents for MIS reports and audits at Abhiyan Minerals' },
+      { n: 'Bid analysis', e: '⚙️', u: 'Coal demand and price analysis helped the Abhiyan Minerals team save ₹33 crore' },
       { n: 'Market research', e: '🧪', u: 'EVERA founder interviews, Piramal strategy, FreshOrigin brand' }
     ]},
     { name: 'Data & analytics', color: '#35d6b5', rx: 505, ry: 296, speed: -0.05, icon: true, items: [
@@ -264,7 +264,7 @@
   intro
     .to('.hero-title .char', { yPercent: 0, rotate: 0, duration: 1.3, stagger: 0.045, ease: 'expo.out' })
     .fromTo('#hero .reveal-up', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 1.1, stagger: 0.08, ease: 'expo.out' }, '-=1.0')
-    .from('.nav', { yPercent: -150, duration: 1, ease: 'expo.out' }, '-=1')
+    .fromTo('.nav', { yPercent: -150 }, { yPercent: 0, duration: 1, ease: 'expo.out', clearProps: 'transform' }, '-=1')
     .add(function () { $$('#hero [data-count]').forEach(runCount); }, '-=.9');
   gsap.set('.char-up .char', { y: 0, yPercent: 115, rotate: 6 });
 
